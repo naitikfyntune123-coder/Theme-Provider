@@ -1,5 +1,6 @@
 import clsx from "clsx";
 import { Pencil, Trash2 } from "lucide-react";
+import ThemePreview from "./ThemePreview";
 
 interface ThemeCardProps {
     name: string;
@@ -18,7 +19,6 @@ interface ThemeCardProps {
 }
 
 const ThemeCard = ({
-    name,
     active = false,
     onToggle,
     onEdit,
@@ -28,50 +28,7 @@ const ThemeCard = ({
     return (
         <div className="overflow-hidden rounded-xl border border-secondary bg-background shadow-sm">
             {/* Theme Preview */}
-            <div
-                className="space-y-5 p-6"
-                style={{
-                    background: colors.background,
-                }}
-            >
-                <div className="space-y-2">
-                    <p
-                        className="text-sm font-semibold"
-                        style={{ color: colors.text }}
-                    >
-                        {name}
-                    </p>
-
-                    <div
-                        className="h-10 rounded-lg"
-                        style={{
-                            background: colors.primary,
-                        }}
-                    />
-
-                    <div
-                        className="h-10 rounded-lg"
-                        style={{
-                            background: colors.secondary,
-                        }}
-                    />
-                </div>
-
-                <div
-                    className="rounded-md  p-3"
-                    style={{
-                        background: colors.secondary,
-                    }}
-                >
-                    {/* <p
-                        style={{
-                            color: colors.text,
-                        }}
-                    >
-                        Sample Text
-                    </p> */}
-                </div>
-            </div>
+            <ThemePreview colors={colors} />
 
             {/* Footer */}
             <div className="flex items-center justify-between border-t border-secondary p-4">
