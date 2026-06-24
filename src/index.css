@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* Runtime Theme Variables */
+:root {
+  --theme-primary: #2563eb;
+  --theme-secondary: #64748b;
+  --theme-background: #ffffff;
+  --theme-text: #111827;
+}
+
+/* Tailwind Theme Tokens */
+@theme {
+  --color-primary: var(--theme-primary);
+  --color-secondary: var(--theme-secondary);
+  --color-background: var(--theme-background);
+  --color-text: var(--theme-text);
+}
+
+body {
+  margin: 0;
+  background-color: var(--theme-background);
+  color: var(--theme-text);
+  font-family: sans-serif;
+}
